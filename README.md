@@ -5,8 +5,9 @@ with Libra Media Player. It does not contain Libra application source code.
 
 ## Downloads
 
-Each distributed Libra version/build has a matching GitHub Release with these
-assets:
+A new GitHub Release is published when the packaged third-party source or build
+recipes change. From build 111 on, a build without its own Release uses the most
+recent earlier one. Each Release has these assets:
 
 - `Libra-<version>-<build>-LGPL-source.zip`
 - `Libra-<version>-<build>-LGPL-source.zip.sha256`
